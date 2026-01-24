@@ -8,7 +8,6 @@
    5) Navbar style change on scroll
    6) Scroll-reveal animations
 ========================= */
-alert("JS LOADED ✅");
 document.addEventListener("DOMContentLoaded", () => {
   /* --------- Helpers --------- */
   const $ = (sel, parent = document) => parent.querySelector(sel);
@@ -220,4 +219,5 @@ document.addEventListener("DOMContentLoaded", () => {
 
   elementsToReveal.forEach((el) => io.observe(el));
 });
+
 
