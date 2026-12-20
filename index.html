@@ -226,14 +226,22 @@
     </div>
     <div id="resv" class="resv">
         <form>
-            <h3>Make a Reservation</h3><br>
-            Full Name:<br> <input type="text" placeholder="Enter your name" required> <br>
-            Email:<br> <input type="email" placeholder="Enter your Email address" required><br>
-            Phone:<br> <input type="tel" placeholder="Enter your contact number" maxlength="10" minlength="10" required><br>
-            Reservation date:<br> <input type="date" placeholder="dd/mm/yy" required><br>
-            Time:<br><input type="time" required><br>
-            Number of Guests:<br><input type="number" placeholder="Select guests" required><br>
-            Special Requests:<br><input type="text" placeholder="Any special dietary requirements or requests"><br>
+            <h3>Make a Reservation</h3>
+            <p class="reservation-note" role="note">Demo only: reservation details are validated in your browser but are not sent or saved.</p><br>
+            <label for="reservation-name">Full Name:</label><br>
+            <input id="reservation-name" name="name" type="text" autocomplete="name" placeholder="Enter your name" minlength="2" required><br>
+            <label for="reservation-email">Email:</label><br>
+            <input id="reservation-email" name="email" type="email" autocomplete="email" placeholder="Enter your email address" required><br>
+            <label for="reservation-phone">Phone:</label><br>
+            <input id="reservation-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="Enter your 10-digit contact number" pattern="[6-9][0-9]{9}" maxlength="10" minlength="10" required><br>
+            <label for="reservation-date">Reservation date:</label><br>
+            <input id="reservation-date" name="date" type="date" required><br>
+            <label for="reservation-time">Time:</label><br>
+            <input id="reservation-time" name="time" type="time" required><br>
+            <label for="reservation-guests">Number of Guests:</label><br>
+            <input id="reservation-guests" name="guests" type="number" min="1" max="20" step="1" placeholder="Select guests" required><br>
+            <label for="reservation-requests">Special Requests:</label><br>
+            <input id="reservation-requests" name="specialRequests" type="text" maxlength="500" placeholder="Any special dietary requirements or requests"><br>
             <button type="submit">Submit the Reservation</button>        
         </form>
     </div>

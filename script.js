@@ -85,6 +85,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // Create a message area under the form title
     const msg = document.createElement("div");
     msg.className = "form-message";
+    msg.setAttribute("role", "status");
+    msg.setAttribute("aria-live", "polite");
     msg.style.marginTop = "10px";
     msg.style.fontSize = "1rem";
     msg.style.display = "none";
@@ -155,12 +157,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const selected = new Date(`${date}T${time}`);
       if (selected < now) return showMsg("Please choose a future date/time.", false);
 
-      // Success
-      showMsg(`Reservation confirmed ✅  See you soon, ${name.split(" ")[0]}!`, true);
-
-      form.reset();
-      // re-apply min date after reset
-      if (inputs.date && inputs.date.min) inputs.date.value = "";
+      // This is a front-end-only demo: no reservation is transmitted or stored.
+      showMsg(
+        `Your details look valid, ${name.split(" ")[0]}. This demo does not send or save reservations.`,
+        true
+      );
     });
   }
 
