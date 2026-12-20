@@ -1,6 +1,14 @@
-# La Vista — Restaurant Website
+<div align="center">
 
-A responsive restaurant landing page showcasing the La Vista dining experience. Built with semantic HTML, custom CSS and vanilla JavaScript.
+# La Vista
+
+**A responsive restaurant website with a clean, welcoming presentation.**
+
+<img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&labelColor=1f2937" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&labelColor=1f2937" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&labelColor=1f2937" alt="JavaScript"/> <img src="https://img.shields.io/badge/Frontend-111827?style=flat-square&labelColor=1f2937" alt="Frontend"/>
+
+</div>
+
+---
 
 ## Overview
 
@@ -49,3 +57,4 @@ Potential improvements include stronger form validation, accessibility refinemen
 ---
 
 A frontend practice project by Shreesh Pandey.
+
