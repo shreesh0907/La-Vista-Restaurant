@@ -1,83 +1,51 @@
-# 🍽️ La Vista Restaurant Website
+# La Vista — Restaurant Website
 
-A responsive restaurant website built using **HTML and CSS**, showcasing authentic Indian cuisine with a clean, modern layout and mobile-friendly design.
+A responsive restaurant landing page showcasing the La Vista dining experience. Built with semantic HTML, custom CSS and vanilla JavaScript.
 
----
+## Overview
 
-## 🌟 Features
+The site brings the restaurant's story, menu and contact information into a single, mobile-friendly page.
 
-* Sticky navigation bar
-* Hero section with call-to-action buttons
-* Categorized restaurant menu
-* About section with image and description
-* Contact section with reservation form
-* Responsive footer with quick links and opening hours
-* Mobile-friendly layout using Flexbox and media queries
+## Features
 
----
+- Responsive navigation and page sections
+- Restaurant hero and about section
+- Menu presentation
+- Contact and reservation form UI
+- Custom styling and image assets
 
-## 🛠️ Technologies Used
+## Tech stack
 
-* **HTML5** – Semantic structure
-* **CSS3** – Styling, Flexbox, media queries
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
----
+## Project structure
 
-## 📱 Responsive Design
-
-The website is fully responsive and adapts to different screen sizes:
-
-* Desktop-first design
-* Optimized layout for tablets and mobile devices (≤ 768px)
-* Flexible sections using Flexbox
-
----
-
-## 📂 Project Structure
-
-```
-LaVista-Restaurant/
-│
+```text
+La-Vista-Restaurant/
+├── images/
 ├── index.html
+├── script.js
 ├── style.css
-├── Main.png
-├── aboutus.png
 └── README.md
 ```
 
----
+## Run locally
 
-## 🚀 How to Run the Project
+No build step or package installation is required.
 
-1. Clone the repository:
+```bash
+git clone https://github.com/shreesh0907/La-Vista-Restaurant.git
+cd La-Vista-Restaurant
+```
 
-   ```bash
-   git clone https://github.com/your-username/lavista-restaurant.git
-   ```
-2. Open `index.html` in your browser
+Open `index.html` in a browser. For a more realistic local development environment, use the Live Server extension in VS Code.
 
-No additional setup required.
+## Next steps
 
----
-
-## 📌 Future Improvements
-
-* Add JavaScript for:
-
-  * Hamburger menu
-  * Form validation
-  * Smooth scrolling
-* Improve accessibility (ARIA labels)
-* Add animations and transitions
+Potential improvements include stronger form validation, accessibility refinements and automated browser checks.
 
 ---
 
-## 👨‍💻 Author
-
-Created by **SHREESH PANDEY** as a frontend practice project.
-
----
-
-## 📄 License
-
-This project is open source and available under the **MIT License**.
+A frontend practice project by Shreesh Pandey.
